@@ -1,26 +1,26 @@
 class Gh0stcli < Formula
   desc "Client and MCP server for the gh0stcloud managed Kubernetes platform"
   homepage "https://gh0stservice.com/en/gh0stcloud/self-service"
-  version "0.17.0"
+  version "0.18.0"
   license "LGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.17.0/gh0stcli_0.17.0_darwin_arm64.tar.gz"
-      sha256 "ad2624522735e67374e3ce1bf995e892907d056b925b674d78be075089607460"
+      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.18.0/gh0stcli_0.18.0_darwin_arm64.tar.gz"
+      sha256 "bc27931c725c584689732e5fadfd46646177bd036b411029e4fff27c89a0ad06"
     else
-      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.17.0/gh0stcli_0.17.0_darwin_amd64.tar.gz"
-      sha256 "12b3f1659b16d57a4e422d75c5235e280b975458f6b84e9c419c43ebc9c1584c"
+      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.18.0/gh0stcli_0.18.0_darwin_amd64.tar.gz"
+      sha256 "f648120faaa306924b4b52c999044fe506c2614900df3932a273417eba0e9e6a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.17.0/gh0stcli_0.17.0_linux_arm64.tar.gz"
-      sha256 "77620956953a4c7adeba0233aeaef019ac9c7aaca86a3818a3c30ef461da24ca"
+      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.18.0/gh0stcli_0.18.0_linux_arm64.tar.gz"
+      sha256 "a3325d591ffd5ac00c4cb9e574c93890241d3eaef99c753bfa754e249c4b3430"
     else
-      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.17.0/gh0stcli_0.17.0_linux_amd64.tar.gz"
-      sha256 "832c8bddc35399b1bd2dcf86941bedd4d840d772ac3d5ee6063b9ff021497079"
+      url "https://nbg1.your-objectstorage.com/gh0stservice-updates-vb4/gh0stcli/releases/v0.18.0/gh0stcli_0.18.0_linux_amd64.tar.gz"
+      sha256 "fd14689c4565232546c57612ca8a8724781e0ca76df4f22c81fb09af785e3aa0"
     end
   end
 
